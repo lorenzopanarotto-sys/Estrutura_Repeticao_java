@@ -1,3 +1,4 @@
+package repeticao;
 public class For4 {
     public static void main(String[] args) {
         int resultado = 0;
